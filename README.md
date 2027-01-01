@@ -1,6 +1,6 @@
 # jinsb 汉化合集
 
-去重 + 汉化的 jinsb 插件源，共 **86 个插件**。插件名称、介绍、分类和设置项已汉化为简体中文；插件脚本未做任何修改，作者与版本保持原样。
+去重 + 汉化的 jinsb 插件源，共 **88 个插件**。插件名称、介绍、分类和设置项已汉化为简体中文；插件脚本未做任何修改，作者与版本保持原样。
 
 ## 添加源
 
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json
 - [Alaaaya / jinsb-source](https://github.com/Alaaaya/jinsb-source) — 图标名称淡化、隐藏页面圆点
 - [NightVibes33 / jinsb](https://github.com/NightVibes33/jinsb) — 应用多容器 Lite
 - [Jond_ie](https://jond-ie.github.io/jinsb-repo/) — 应用数据管理、移除 App 资源库、隐藏 Dock 背景、隐藏 Home 横条
-- [a2058668308-oss / jinsb-source](https://github.com/a2058668308-oss/jinsb-source) — 微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗
+- [a2058668308-oss / jinsb-source](https://github.com/a2058668308-oss/jinsb-source) — 微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、动画速率调整、Liquid Glass 调节
 - [Ginsu (noahlittle.net)](https://noahlittle.net/jinsb/repo.json) — 一键清理后台
 - [elixss / jinsb-source](https://github.com/elixss/jinsb-source) — Duo 左手模式
 

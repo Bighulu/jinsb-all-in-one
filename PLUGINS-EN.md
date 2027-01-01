@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 86 packages.
+Total included: 88 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -95,6 +95,10 @@ Total included: 86 packages.
 | KillControl | 一键清理后台 | `com.ginsu.killcontrol` | 2.1.0 | Ginsu | [Ginsu (noahlittle.net)](https://noahlittle.net/jinsb/repo.json) |
 
 | DuoLeft | Duo 左手模式 | `io.github.elixss.duoleft` | 1.4 | elixss | [elixss](https://github.com/elixss/jinsb-source) |
+
+| 动画速率调整 | 动画速率调整 | `cn.animspeed.jinsb` | 1.1 | jinsb 移植 | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
+
+| Liquid Glass 调节（Glasser） | Liquid Glass 调节（Glasser） | `cn.glasser.jinsb` | 1.0 | jinsb 移植（原作 Mr-P0tat00 / Glasser） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 
 ## Pending / external (not included)
 
