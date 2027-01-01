@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 88 packages.
+Total included: 89 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -100,15 +100,7 @@ Total included: 88 packages.
 
 | Liquid Glass 调节（Glasser） | Liquid Glass 调节（Glasser） | `cn.glasser.jinsb` | 1.0 | jinsb 移植（原作 Mr-P0tat00 / Glasser） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 
-## Pending / external (not included)
-
-| Original name | Chinese name | ID | Version | Author | Original source |
-|---|---|---|---|---|---|
 | Notisland | 灵动岛通知 | `com.yangjiii.island` | 1.0 | YangJiiii | [YangJiiii (dangdi.dev)](https://dangdi.dev/jinsb/) |
-
-Notisland is not bundled yet: its package file could not be fetched reliably
-from dangdi.dev at build time, and its script was not approximated. Add it
-from the original source above, or bundle it once the exact package is obtained.
 
 ## Removed as exact functional duplicates (2027-01-01)
 

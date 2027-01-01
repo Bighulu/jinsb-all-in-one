@@ -1,6 +1,6 @@
 # jinsb 汉化合集
 
-去重 + 汉化的 jinsb 插件源，共 **88 个插件**。插件名称、介绍、分类和设置项已汉化为简体中文；插件脚本未做任何修改，作者与版本保持原样。
+去重 + 汉化的 jinsb 插件源，共 **89 个插件**。插件名称、介绍、分类和设置项已汉化为简体中文；插件脚本未做任何修改，作者与版本保持原样。
 
 ## 添加源
 
@@ -27,8 +27,9 @@ https://raw.githubusercontent.com/Bighulu/jinsb-all-in-one/main/repo.json
 - [a2058668308-oss / jinsb-source](https://github.com/a2058668308-oss/jinsb-source) — 微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、动画速率调整、Liquid Glass 调节
 - [Ginsu (noahlittle.net)](https://noahlittle.net/jinsb/repo.json) — 一键清理后台
 - [elixss / jinsb-source](https://github.com/elixss/jinsb-source) — Duo 左手模式
+- [YangJiiii (dangdi.dev)](https://dangdi.dev/jinsb/) — 灵动岛通知
 
-英文原名清单见 [PLUGINS-EN.md](PLUGINS-EN.md)，用于后续添加新插件时对比去重。Notisland（灵动岛通知）因原站文件未能可靠获取，暂未收录，清单中已标注其原源地址。
+英文原名清单见 [PLUGINS-EN.md](PLUGINS-EN.md)，用于后续添加新插件时对比去重。
 
 ## 后续添加新插件
 
