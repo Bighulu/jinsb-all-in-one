@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 90 packages.
+Total included: 91 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -98,6 +98,7 @@ Total included: 90 packages.
 | 微信消息防撤回 | 微信消息防撤回 | `cn.chunqing.jinsb` | 1.0 | jinsb 移植（原作 cpdd18 / 纯情の助手） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 | 灵动岛偏移 | 灵动岛偏移 | `cn.llld.ldd` | 1.2 | 来了老弟 | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 | 隐藏序列号（关于本机） | 隐藏序列号（关于本机） | `cn.hidesn.jinsb` | 1.0 | jinsb 移植（原作 ichitaso / HideSerialNumber） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
+| KillControl | 一键清理后台 | `com.ginsu.killcontrol` | 2.1.0 | Ginsu | [Ginsu (noahlittle.net)](https://noahlittle.net/jinsb/repo.json) |
 
 ## Pending / external (not included)
 
