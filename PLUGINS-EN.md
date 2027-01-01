@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 91 packages.
+Total included: 92 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -99,6 +99,8 @@ Total included: 91 packages.
 | 灵动岛偏移 | 灵动岛偏移 | `cn.llld.ldd` | 1.2 | 来了老弟 | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 | 隐藏序列号（关于本机） | 隐藏序列号（关于本机） | `cn.hidesn.jinsb` | 1.0 | jinsb 移植（原作 ichitaso / HideSerialNumber） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 | KillControl | 一键清理后台 | `com.ginsu.killcontrol` | 2.1.0 | Ginsu | [Ginsu (noahlittle.net)](https://noahlittle.net/jinsb/repo.json) |
+
+| DuoLeft | Duo 左手模式 | `io.github.elixss.duoleft` | 1.4 | elixss | [elixss](https://github.com/elixss/jinsb-source) |
 
 ## Pending / external (not included)
 
