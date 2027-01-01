@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 89 packages.
+Total included: 88 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -96,7 +96,6 @@ Total included: 89 packages.
 
 | DuoLeft | Duo 左手模式 | `io.github.elixss.duoleft` | 1.4 | elixss | [elixss](https://github.com/elixss/jinsb-source) |
 
-| 动画速率调整 | 动画速率调整 | `cn.animspeed.jinsb` | 1.1 | jinsb 移植 | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 
 | Liquid Glass 调节（Glasser） | Liquid Glass 调节（Glasser） | `cn.glasser.jinsb` | 1.0 | jinsb 移植（原作 Mr-P0tat00 / Glasser） | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 
