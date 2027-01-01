@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 92 packages.
+Total included: 86 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -56,11 +56,9 @@ Total included: 92 packages.
 | GridSize | 主屏幕网格大小 | `com.skylo.gridsize` | 0.3 | Skylo | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Heure et Date FR | 状态栏法语日期 | `fr.perso.heuredate` | 1.0.1 | YV5B0 | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Hide Dock Background | 隐藏 Dock 背景 | `com.cyanide.hidedockbg` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
-| Hide Home Bar | 隐藏 Home 横条 | `com.cyanide.hidehomebar` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Hide New App Dots | 隐藏新应用蓝点 | `com.cyanide.hidenewappdots` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Hide Page Dots | 隐藏页面圆点 | `com.cyanide.hidepagedots` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | HideBar | 隐藏底部横条 | `com.alaaya.hidebar` | 1.0 | Alaaaya | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
-| HideBar FR | 隐藏底部横条（法语版） | `fr.yv5b0.hidebar` | 1.0 | Alaaaya ; version FR : YV5B0 | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Home Labels | 应用标签显示 | `com.cyanide.homelabels` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Home Layout Extras | 主屏幕布局微调 | `com.cyanide.homelayout` | 1.0.0 | Cyanide (ported to jinsb) | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Horloge FR | 锁屏法语时钟 | `fr.perso.horloge` | 1.1.1 | YV5B0 | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
@@ -75,12 +73,8 @@ Total included: 92 packages.
 | Lunajin | 紧凑锁屏时钟 | `com.skylo.lunajin` | 0.2 | Skylo | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Metal HUD 显示 | Metal HUD 显示 | `cn.metalhud.jinsb` | 1.0 | jinsb 移植 | [alexis (a2058668308-oss)](https://github.com/a2058668308-oss/jinsb-source) |
 | MilkyWay Pro | 浮动窗口主题 Pro | `com.alaaya.milkywaypro` | 1.2 | Alaaaya | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
-| No App Library | 移除 App 资源库（Jond_ie 版） | `com.johndie.noapplibrary` | 1.0.0 | Jond_ie | [Jond_ie](https://jond-ie.github.io/jinsb-repo/) |
 | No Camera Swipe | 禁止锁屏滑开相机 | `com.johndie.nocameraswipe` | 1.0.0 | Jond_ie | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
-| No Dock Background | 隐藏 Dock 背景（Jond_ie 版） | `com.johndie.nodockbackground` | 1.0.0 | Jond_ie | [Jond_ie](https://jond-ie.github.io/jinsb-repo/) |
-| No Home Bar | 隐藏 Home 横条（Jond_ie 版） | `com.johndie.nohomebar` | 1.1.0 | Jond_ie | [Jond_ie](https://jond-ie.github.io/jinsb-repo/) |
 | NoIslandActivities 🏝️ | 禁用灵动岛实时活动 | `com.nightvibes33.noisland` | 1.0.5 | ZYN | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
-| NoPageDots | 隐藏页面圆点（Alaa 版） | `com.34306.nopagedots` | 1.0 | 34306 | [Alaaaya](https://github.com/Alaaaya/jinsb-source) |
 | NoTodayView 📅 | 禁用今日视图 | `com.nightvibes33.notodayview` | 1.0.5 | ZYN | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | Now Playing | 主屏幕正在播放 | `com.skylo.nowplaying` | 0.3 | Skylo | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
 | PullOver Pro | 应用浮窗 Pro | `com.johndie.pulloverpro` | 1.1.2 | c1d3r, Jond_ie | [John Herry](https://github.com/minhdepzai11200-hash/John-Herry-Repo) |
@@ -111,3 +105,12 @@ Total included: 92 packages.
 Notisland is not bundled yet: its package file could not be fetched reliably
 from dangdi.dev at build time, and its script was not approximated. Add it
 from the original source above, or bundle it once the exact package is obtained.
+
+## Removed as exact functional duplicates (2027-01-01)
+
+- 移除 App 资源库（Jond_ie 版）— 与 Cyanide 版功能完全相同，保留 Cyanide 版
+- 隐藏 Dock 背景（Jond_ie 版）— 与 Cyanide 版相同，Cyanide 版多阴影选项
+- 隐藏 Home 横条（Cyanide 版）— 功能被 Alaaaya 版覆盖（可分别选锁屏/主屏幕/应用内）
+- 隐藏 Home 横条（Jond_ie 版）— 同上，被 Alaaaya 版覆盖
+- 隐藏底部横条（法语版）— 与 Alaaaya 原版完全相同，仅语言不同
+- 隐藏页面圆点（Alaa 版）— 与 Cyanide 版相同，Cyanide 版可保留搜索按钮
