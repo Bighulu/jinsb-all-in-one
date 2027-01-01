@@ -3,7 +3,7 @@
  "name": "灵动岛玻璃背景（Licht 版） · GlassIsland",
  "version": "0.1.1",
  "author": "Licht",
- "description": "展开的灵动岛控件背景由黑色渐变为玻璃效果。实验性，仅在 iOS 27.0 测试过。",
+ "description": "展开的灵动岛控件背景由黑色渐变为玻璃效果。iOS 27 实验性功能，紧凑状态的灵动岛保持黑色。",
  "section": "灵动岛",
  "prefs": [
   {
