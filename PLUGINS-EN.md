@@ -4,7 +4,7 @@ Retained for deduplication: when adding a new source, compare package `id`s
 against this list (or run `tools/check_duplicates.py`). Chinese names are the
 localized names used in this source; original names/authors are unchanged.
 
-Total included: 414 packages.
+Total included: 415 packages.
 
 | Original name | Chinese name | ID | Version | Author | Original source |
 |---|---|---|---|---|---|
@@ -415,6 +415,8 @@ Total included: 414 packages.
 | 按键边框动画 · Bezel Pop-Out Animation | 按键边框动画 · Bezel Pop-Out Animation | `com.vex.popoutbezel` | 2.4.0-zh1 | vex · 007over汉化 | [007over/jinsb-zh](https://github.com/007over/jinsb-zh) |
 | 图标重力 · Gravity | 图标重力 · Gravity | `dev.0ruka.gravity` | 0.1.0-zh1 | Jamie · 007over汉化 | [007over/jinsb-zh](https://github.com/007over/jinsb-zh) |
 | 桌面大鹅 · Goose | 桌面大鹅 · Goose | `dev.0ruka.goose` | 0.1.0-zh1 | Jamie · 007over汉化 | [007over/jinsb-zh](https://github.com/007over/jinsb-zh) |
+
+| GlassIsland | 灵动岛玻璃背景（Licht 版） · GlassIsland | `io.github.licht-jb.glassisland` | 0.1.1 | Licht | [licht.dev](https://licht.dev/jinsb/repo.json) |
 
 ## Removed as exact functional duplicates (2027-01-01)
 
